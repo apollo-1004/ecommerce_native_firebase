@@ -35,3 +35,4 @@ yarn-error.*
 *.tsbuildinfo
 
 Firebase.js
+AUTO_HISTORY.txt
