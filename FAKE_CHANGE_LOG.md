@@ -8,3 +8,4 @@
 2018-09-22 20:25:46 +0000 - Resolved performance bottleneck in database queries
 2018-09-22 20:57:23 +0000 - Fixed issue with database connection pooling
 2018-09-22 19:59:32 +0000 - Fixed issue with file downloads
+2018-09-23 17:39:49 +0000 - Implemented password hashing for user authentication
