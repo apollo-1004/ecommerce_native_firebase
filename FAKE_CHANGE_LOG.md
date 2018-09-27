@@ -11,3 +11,4 @@
 2018-09-23 17:39:49 +0000 - Implemented password hashing for user authentication
 2018-09-23 17:38:49 +0000 - Documented API endpoints
 2018-09-27 11:07:00 +0000 - Implemented backup and restore functionality
+2018-09-27 10:26:31 +0000 - Implemented RESTful API endpoints
