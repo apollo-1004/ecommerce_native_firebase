@@ -13,3 +13,4 @@
 2018-09-27 11:07:00 +0000 - Implemented backup and restore functionality
 2018-09-27 10:26:31 +0000 - Implemented RESTful API endpoints
 2018-09-28 08:29:30 +0000 - Added support for file uploads
+2018-09-28 17:17:11 +0000 - Implemented password hashing for user authentication
