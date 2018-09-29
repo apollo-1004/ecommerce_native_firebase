@@ -16,3 +16,4 @@
 2018-09-28 17:17:11 +0000 - Implemented password hashing for user authentication
 2018-09-28 20:31:51 +0000 - Fixed issue with file permissions
 2018-09-28 19:19:49 +0000 - Refactored CSS for improved styling
+2018-09-29 19:57:37 +0000 - Refactored JavaScript code for better modularity
