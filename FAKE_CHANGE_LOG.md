@@ -18,3 +18,4 @@
 2018-09-28 19:19:49 +0000 - Refactored CSS for improved styling
 2018-09-29 19:57:37 +0000 - Refactored JavaScript code for better modularity
 2018-09-30 14:17:30 +0000 - Fixed issue with database connection pooling
+2018-09-30 15:55:29 +0000 - Fixed memory leak issue
