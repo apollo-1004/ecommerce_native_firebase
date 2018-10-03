@@ -20,3 +20,4 @@
 2018-09-30 14:17:30 +0000 - Fixed issue with database connection pooling
 2018-09-30 15:55:29 +0000 - Fixed memory leak issue
 2018-09-30 19:51:43 +0000 - Added support for internationalization
+2018-10-03 17:37:29 +0000 - Fixed issue with file permissions
