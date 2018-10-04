@@ -23,3 +23,4 @@
 2018-10-03 17:37:29 +0000 - Fixed issue with file permissions
 2018-10-03 18:08:56 +0000 - Fixed issue with infinite loop in algorithm
 2018-10-03 15:07:11 +0000 - Added support for file uploads
+2018-10-04 10:33:54 +0000 - Optimized database schema
