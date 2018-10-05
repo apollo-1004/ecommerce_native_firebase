@@ -28,3 +28,4 @@
 2018-10-04 15:15:15 +0000 - Removed deprecated code
 2018-10-05 15:47:31 +0000 - Resolved compatibility issues with Python 3.9
 2018-10-05 16:34:01 +0000 - Fixed security vulnerability
+2018-10-05 16:10:05 +0000 - Resolved performance bottleneck in database queries
