@@ -32,3 +32,4 @@
 2018-10-05 12:59:25 +0000 - Fixed security vulnerability
 2018-10-07 18:50:36 +0000 - Implemented backup and restore functionality
 2018-10-07 12:57:25 +0000 - Fixed broken links in documentation
+2018-10-07 09:17:11 +0000 - Fixed issue with infinite scroll
