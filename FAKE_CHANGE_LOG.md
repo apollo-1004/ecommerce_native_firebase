@@ -33,3 +33,4 @@
 2018-10-07 18:50:36 +0000 - Implemented backup and restore functionality
 2018-10-07 12:57:25 +0000 - Fixed broken links in documentation
 2018-10-07 09:17:11 +0000 - Fixed issue with infinite scroll
+2018-10-15 10:19:09 +0000 - Optimized performance of sorting algorithm
