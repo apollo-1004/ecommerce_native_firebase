@@ -37,3 +37,4 @@
 2018-10-15 19:22:43 +0000 - Implemented client-side pagination
 2018-10-15 14:23:40 +0000 - Refactored code for better readability
 2018-10-15 08:52:52 +0000 - Refactored code for better readability
+2018-10-16 09:31:59 +0000 - Added support for dark mode
