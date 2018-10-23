@@ -39,3 +39,4 @@
 2018-10-15 08:52:52 +0000 - Refactored code for better readability
 2018-10-16 09:31:59 +0000 - Added support for dark mode
 2018-10-18 20:25:44 +0000 - Implemented email verification for user registration
+2018-10-23 19:03:00 +0000 - Fixed issue with database connection pooling
