@@ -43,3 +43,4 @@
 2018-10-23 09:24:04 +0000 - Fixed issue with file permissions
 2018-10-23 15:29:22 +0000 - Fixed issue with file permissions
 2018-10-23 09:17:48 +0000 - Refactored error handling logic
+2018-10-24 17:07:28 +0000 - Fixed memory leak issue
