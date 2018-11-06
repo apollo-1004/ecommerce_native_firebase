@@ -52,3 +52,4 @@
 2018-11-03 12:47:54 +0000 - Implemented password hashing for user authentication
 2018-11-03 10:47:23 +0000 - Implemented new UI design
 2018-11-06 19:11:16 +0000 - Fixed broken integration tests
+2018-11-06 14:42:21 +0000 - Fixed issue with infinite scroll
