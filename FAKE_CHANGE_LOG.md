@@ -53,3 +53,4 @@
 2018-11-03 10:47:23 +0000 - Implemented new UI design
 2018-11-06 19:11:16 +0000 - Fixed broken integration tests
 2018-11-06 14:42:21 +0000 - Fixed issue with infinite scroll
+2018-11-06 09:06:57 +0000 - Added support for web sockets
