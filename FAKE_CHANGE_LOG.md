@@ -56,3 +56,4 @@
 2018-11-06 09:06:57 +0000 - Added support for web sockets
 2018-11-07 15:36:52 +0000 - Added logging for debugging purposes
 2018-11-07 20:19:15 +0000 - Implemented backup and restore functionality
+2018-11-07 10:21:46 +0000 - Refactored code to adhere to PEP 8 guidelines
