@@ -59,3 +59,4 @@
 2018-11-07 10:21:46 +0000 - Refactored code to adhere to PEP 8 guidelines
 2018-11-13 09:40:56 +0000 - Added support for dark mode
 2018-11-13 15:57:47 +0000 - Fixed issue with data validation
+2018-11-13 18:33:45 +0000 - Added support for file uploads
