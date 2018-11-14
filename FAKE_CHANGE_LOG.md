@@ -63,3 +63,4 @@
 2018-11-13 19:58:52 +0000 - Added support for custom themes
 2018-11-14 12:25:47 +0000 - Implemented caching for improved performance
 2018-11-14 12:14:43 +0000 - Fixed issue with file downloads
+2018-11-14 08:41:12 +0000 - Added support for file uploads
