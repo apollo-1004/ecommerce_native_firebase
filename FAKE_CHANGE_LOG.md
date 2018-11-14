@@ -61,3 +61,4 @@
 2018-11-13 15:57:47 +0000 - Fixed issue with data validation
 2018-11-13 18:33:45 +0000 - Added support for file uploads
 2018-11-13 19:58:52 +0000 - Added support for custom themes
+2018-11-14 12:25:47 +0000 - Implemented caching for improved performance
