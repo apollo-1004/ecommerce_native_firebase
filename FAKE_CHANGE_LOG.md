@@ -64,3 +64,4 @@
 2018-11-14 12:25:47 +0000 - Implemented caching for improved performance
 2018-11-14 12:14:43 +0000 - Fixed issue with file downloads
 2018-11-14 08:41:12 +0000 - Added support for file uploads
+2018-11-16 12:47:10 +0000 - Implemented client-side pagination
