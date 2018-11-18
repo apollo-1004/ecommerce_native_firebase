@@ -68,3 +68,4 @@
 2018-11-16 10:49:04 +0000 - Resolved compatibility issues with Python 3.9
 2018-11-16 17:13:09 +0000 - Updated dependencies to latest versions
 2018-11-18 11:14:58 +0000 - Implemented feature toggle functionality
+2018-11-18 14:02:32 +0000 - Implemented RESTful API endpoints
