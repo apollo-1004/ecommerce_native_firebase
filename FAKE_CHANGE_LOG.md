@@ -74,3 +74,4 @@
 2018-11-20 12:33:57 +0000 - Added support for user avatars
 2018-11-20 11:18:15 +0000 - Fixed issue with file downloads
 2018-11-20 11:56:18 +0000 - Added error handling for edge case
+2018-11-20 08:51:19 +0000 - Resolved performance bottleneck in database queries
