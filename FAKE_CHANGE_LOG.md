@@ -71,3 +71,4 @@
 2018-11-18 14:02:32 +0000 - Implemented RESTful API endpoints
 2018-11-18 08:05:46 +0000 - Implemented client-side validation for forms
 2018-11-18 17:59:52 +0000 - Fixed issue with memory
+2018-11-20 12:33:57 +0000 - Added support for user avatars
