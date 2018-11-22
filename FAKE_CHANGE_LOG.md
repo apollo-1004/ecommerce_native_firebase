@@ -78,3 +78,4 @@
 2018-11-22 19:19:53 +0000 - Implemented caching for improved performance
 2018-11-22 10:01:21 +0000 - Documented API endpoints
 2018-11-22 18:22:37 +0000 - Fixed broken links in documentation
+2018-11-22 10:36:04 +0000 - Implemented two-factor authentication
