@@ -79,3 +79,4 @@
 2018-11-22 10:01:21 +0000 - Documented API endpoints
 2018-11-22 18:22:37 +0000 - Fixed broken links in documentation
 2018-11-22 10:36:04 +0000 - Implemented two-factor authentication
+2018-11-27 20:53:24 +0000 - Implemented two-factor authentication
