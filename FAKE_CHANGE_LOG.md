@@ -80,3 +80,4 @@
 2018-11-22 18:22:37 +0000 - Fixed broken links in documentation
 2018-11-22 10:36:04 +0000 - Implemented two-factor authentication
 2018-11-27 20:53:24 +0000 - Implemented two-factor authentication
+2018-11-27 16:46:13 +0000 - Added support for internationalization
