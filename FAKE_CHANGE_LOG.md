@@ -83,3 +83,4 @@
 2018-11-27 16:46:13 +0000 - Added support for internationalization
 2018-11-27 13:54:06 +0000 - Fixed broken integration tests
 2018-11-28 15:39:56 +0000 - Updated error messages for clarity
+2018-11-28 08:34:24 +0000 - Updated documentation with examples
