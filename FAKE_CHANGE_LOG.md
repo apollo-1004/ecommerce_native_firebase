@@ -86,3 +86,4 @@
 2018-11-28 08:34:24 +0000 - Updated documentation with examples
 2018-12-02 13:45:06 +0000 - Fixed issue with CSRF protection
 2018-12-02 10:05:45 +0000 - Fixed issue with timezone conversion
+2018-12-02 10:21:39 +0000 - Updated dependencies to latest versions
