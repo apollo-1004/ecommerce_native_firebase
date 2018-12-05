@@ -89,3 +89,4 @@
 2018-12-02 10:21:39 +0000 - Updated dependencies to latest versions
 2018-12-02 20:24:07 +0000 - Optimized database schema
 2018-12-03 11:50:45 +0000 - Fixed issue with infinite loop in algorithm
+2018-12-05 16:48:20 +0000 - Added support for OAuth authentication
