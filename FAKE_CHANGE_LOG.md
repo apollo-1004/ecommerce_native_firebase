@@ -93,3 +93,4 @@
 2018-12-05 16:09:20 +0000 - Refactored code for better code organization
 2018-12-06 17:46:53 +0000 - Updated dependencies to latest versions
 2018-12-11 17:57:03 +0000 - Implemented two-factor authentication
+2018-12-11 20:54:56 +0000 - Added error handling for edge case
