@@ -95,3 +95,4 @@
 2018-12-11 17:57:03 +0000 - Implemented two-factor authentication
 2018-12-11 20:54:56 +0000 - Added error handling for edge case
 2018-12-11 12:28:38 +0000 - Refactored code for better code organization
+2018-12-15 19:44:43 +0000 - Updated error messages for clarity
